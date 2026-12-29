@@ -1,0 +1,6 @@
+{
+  "name": "দেশ কিবোর্ড",
+  "description": "দেশ কিবোর্ড — RGB লাইটিং, লাইভ ভয়েস টাইপিং, বাংলা ফোনেটিক ও সিরিয়াল (ক-খ-গ), ইমোজি মিক্স স্টুডিও এবং আধুনিক থিমসহ অল-ইন-ওয়ান বাংলা-ইংরেজি অ্যান্ড্রয়েড কিবোর্ড।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

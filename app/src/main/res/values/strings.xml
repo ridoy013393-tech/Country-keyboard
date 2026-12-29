@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">দেশ কিবোর্ড</string>
+    <string name="ime_service_label">দেশ কিবোর্ড</string>
+    <string name="subtype_en_us">English (US) · QWERTY</string>
+    <string name="subtype_bn_phonetic">বাংলা · Phonetic (Avro)</string>
+    <string name="subtype_bn_serial">বাংলা · সিরিয়াল (ক-খ-গ)</string>
+    <string name="subtype_bn_probhat">বাংলা · Probhat</string>
+    <string name="subtype_bn_unijoy">বাংলা · Unijoy</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">হোম</string>
+    <string name="nav_emoji">ইমোজি</string>
+    <string name="nav_themes">থিম</string>
+    <string name="nav_tools">টুলস</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Status & Setup -->
+    <string name="setup_title">কিবোর্ড সেটআপ</string>
+    <string name="status_active">ডিফল্ট কিবোর্ড হিসেবে সক্রিয়</string>
+    <string name="status_enabled_not_default">চালু আছে — ডিফল্ট হিসেবে নির্বাচন করুন</string>
+    <string name="status_disabled">এখনো সক্রিয় করা হয়নি</string>
+    <string name="action_enable_ime">১. দেশ কিবোর্ড চালু করুন</string>
+    <string name="action_select_ime">২. ডিফল্ট কিবোর্ড বাছাই করুন</string>
+    <string name="action_switch_ime">কিবোর্ড পরিবর্তন করুন</string>
+    <string name="action_export_settings">ব্যাকআপ</string>
+    <string name="action_import_settings">রিস্টোর</string>
+    <string name="cd_hero_banner">দেশ কিবোর্ড ব্যানার</string>
+</resources>
